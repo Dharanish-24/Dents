@@ -1,0 +1,9 @@
+path: D:\d\dentisto\dental_dataset
+train: images/train
+val: images/val
+
+names:
+  0: Caries
+  1: Gingivitis
+  2: Periodontitis
+  3: Plaque
